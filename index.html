@@ -3,31 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Davy Thery — Auteur de science-fiction | L'Héritage des Vestiges</title>
-<meta name="description" content="Davy Thery, auteur du Fardeau des Vestiges, premier tome de la saga de space opera français L'Héritage des Vestiges. Site officiel.">
+<title>Davy Thery, auteur de science-fiction | L’Héritage des Vestiges</title>
+<meta name="description" content="Site officiel de Davy Thery, auteur de L’Héritage des Vestiges, une saga de space opera français. Tome 1 : Le Fardeau des Vestiges. Tome 2 : L’Éveil des Ombres.">
+<link rel="canonical" href="https://davythery.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://davythery.github.io/">
+<meta property="og:title" content="Davy Thery, L’Héritage des Vestiges">
+<meta property="og:description" content="Un vieux vaisseau, douze personnes, quatre repas. Une saga de space opera français, deux tomes parus.">
+<meta property="og:image" content="https://davythery.github.io/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --teal:#4A9B8E; --noir:#0A0A0A; --creme:#f2ede3; }
+  :root { --teal:#4A9B8E; --noir:#0A0A0A; --creme:#f2ede3; --gris:#b9b2a3; --filet:rgba(74,155,142,.35); }
   * { margin:0; padding:0; box-sizing:border-box; }
   body { background:var(--noir); color:var(--creme); font-family:Georgia,'Times New Roman',serif; line-height:1.65; }
   .wrap { max-width:900px; margin:0 auto; padding:3rem 1.5rem; }
-  header { text-align:center; padding:3rem 0 2rem; border-bottom:1px solid rgba(74,155,142,.35); }
-  h1 { font-size:2.2rem; letter-spacing:.35em; text-transform:uppercase; font-weight:normal; }
+  header { text-align:center; padding:3rem 0 2.5rem; border-bottom:1px solid var(--filet); }
+  h1 { font-size:clamp(1.55rem,6.4vw,2.2rem); letter-spacing:.35em; margin-right:-.35em; text-transform:uppercase; font-weight:normal; }
   header p.role { margin-top:.8rem; color:var(--teal); letter-spacing:.2em; font-size:.85rem; text-transform:uppercase; }
-  main { display:flex; gap:2.5rem; padding:3rem 0; flex-wrap:wrap; align-items:flex-start; }
+  header p.saga { margin-top:1.4rem; color:#cfc9bb; font-size:1.05rem; }
+  .livre { display:flex; flex-wrap:wrap; gap:2.5rem; align-items:flex-start; padding:3.2rem 0; border-bottom:1px solid var(--filet); }
   .cover { flex:0 0 280px; margin:0 auto; }
-  .cover img { width:100%; box-shadow:0 8px 40px rgba(74,155,142,.25); }
-  .texte { flex:1 1 400px; }
-  h2 { font-size:1.15rem; letter-spacing:.25em; text-transform:uppercase; color:var(--teal); margin:2rem 0 1rem; font-weight:normal; }
-  h2:first-child { margin-top:0; }
-  .quote { font-style:italic; font-size:1.15rem; margin:1.2rem 0; color:#cfc9bb; }
-  p + p { margin-top:1rem; }
-  .liens { margin-top:1.4rem; }
+  .cover img { display:block; width:100%; height:auto; box-shadow:0 8px 40px rgba(74,155,142,.25); }
+  .texte { flex:1 1 400px; min-width:0; }
+  .tome { color:var(--gris); letter-spacing:.2em; font-size:.8rem; text-transform:uppercase; }
+  h2 { font-size:1.15rem; line-height:1.5; letter-spacing:.25em; text-transform:uppercase; color:var(--teal); margin:.4rem 0 1rem; font-weight:normal; }
+  .texte p + p { margin-top:1rem; }
+  .texte p.quote { font-style:italic; font-size:1.15rem; margin:0 0 1.2rem; color:#cfc9bb; }
+  .texte p.fort { font-style:italic; color:#cfc9bb; }
+  .texte p.fiche { margin-top:1.4rem; color:var(--gris); font-size:.92rem; }
+  .liens { margin-top:1.1rem; }
   .liens a { display:inline-block; border:1px solid var(--teal); color:var(--creme); text-decoration:none; padding:.55rem 1.2rem; margin:.3rem .4rem .3rem 0; letter-spacing:.08em; font-size:.9rem; }
-  .liens a:hover { background:var(--teal); color:var(--noir); }
-  .aparaitre { border-left:2px solid var(--teal); padding-left:1.2rem; font-style:italic; color:#cfc9bb; }
-  footer { border-top:1px solid rgba(74,155,142,.35); padding:2rem 0 1rem; text-align:center; font-size:.9rem; color:#b9b2a3; }
-  footer a { color:var(--teal); text-decoration:none; }
-  .divider { text-align:center; color:var(--teal); margin:2rem 0; letter-spacing:.5em; }
+  .liens a:hover, .liens a:focus-visible { background:var(--teal); color:var(--noir); }
+  .auteur { padding:3.2rem 0 1rem; display:flow-root; }
+  .auteur h2 { margin-top:0; }
+  .auteur p + p { margin-top:1rem; }
+  .auteur img { float:right; width:180px; height:auto; margin:0 0 1rem 1.8rem; box-shadow:0 4px 20px rgba(74,155,142,.2); }
+  .auteur a, footer a { color:var(--teal); }
+  footer { margin-top:2rem; border-top:1px solid var(--filet); padding:2rem 0 1rem; text-align:center; font-size:.9rem; color:var(--gris); }
+  footer p + p { margin-top:.6rem; }
+  footer a { text-decoration:none; }
+  @media (max-width:560px) {
+    .wrap { padding:1.5rem 1.4rem; }
+    header { padding:2rem 0; }
+    header p.role { letter-spacing:.14em; font-size:.78rem; }
+    .livre { gap:2rem; padding:2.6rem 0; }
+    h2 { letter-spacing:.16em; }
+    .liens a { display:block; text-align:center; margin:.6rem 0; }
+    .auteur img { float:none; display:block; margin:0 auto 1.6rem; }
+  }
 </style>
 </head>
 <body>
@@ -35,47 +61,68 @@
 
 <header>
   <h1>Davy Thery</h1>
-  <p class="role">Auteur — Space opera français</p>
+  <p class="role">Auteur, space opera français</p>
+  <p class="saga"><em>L’Héritage des Vestiges</em>, une saga prévue en six volumes. Deux tomes sont parus.</p>
 </header>
 
 <main>
-  <div class="cover">
-    <img src="couverture.jpg" alt="Couverture du Fardeau des Vestiges, tome 1 de L'Héritage des Vestiges">
-  </div>
 
-  <div class="texte">
-    <h2>Le Fardeau des Vestiges</h2>
-    <p class="quote">« Ce qui dort ne meurt pas. Ce qui dort attend. »</p>
-    <p>À bord du Karn, vieux croiseur cabossé qui dérive aux confins de la Coalition, un homme fuit son passé. Torian Ryzek a cru laisser derrière lui le nom que les Syndicats lui avaient donné. Il a cru que son équipage pouvait suffire à faire une famille. Douze vies serrées dans une coque de métal fatigué.</p>
-    <p>Il se trompait.</p>
-    <p>Quand il ramène à bord, depuis un bas-fond de Veld, un enfant émacié que ses bourreaux appelaient Nu-Pied, Torian ne sait pas encore qu'il vient d'accepter un poids qu'aucune épaule n'a jamais porté. Les Askariens ont disparu depuis des millénaires. Leurs ruines parlent encore.</p>
-    <p>Et quelque chose, à travers ce silence, reconnaît l'enfant.</p>
-    <p style="margin-top:1.2rem">Tome 1 de la saga <em>L'Héritage des Vestiges</em> — six volumes prévus. 498 pages.</p>
-    <div class="liens">
-      <a href="https://www.amazon.fr/dp/B0H3J21YKP">eBook Kindle — 4,99 €</a>
-      <a href="https://www.amazon.fr/dp/B0H3J48DSQ">Broché — 14,99 €</a>
-      <a href="https://www.babelio.com/livres/inconnu-Le-Fardeau-des-Vestiges/2075628">Babelio</a>
+  <article class="livre" id="tome-1">
+    <div class="cover">
+      <img src="tome-1.jpg" width="800" height="1200" alt="Couverture du Fardeau des Vestiges : une ruine triangulaire brisée, éclairée du dedans par une lumière bleu-vert, au milieu des astéroïdes">
     </div>
-    <p style="margin-top:.8rem;font-size:.85rem;color:#b9b2a3">Disponible en lecture illimitée avec Kindle Unlimited.</p>
+    <div class="texte">
+      <p class="tome">Tome 1</p>
+      <h2>Le Fardeau des Vestiges</h2>
+      <p class="quote">« Ce qui dort ne meurt pas. Ce qui dort attend. »</p>
+      <p>Ils sont douze à bord du <em>Karn</em>, un vieux croiseur qui tombe en morceaux. Il reste quatre repas. L’air devient mauvais, et le moteur tiendra un saut, peut-être.</p>
+      <p>Un seul port vend la pièce qui peut les sauver. Les Syndicats l’ont verrouillé. Ils fouillent les docks, et ceux qui refusent de parler disparaissent. Ils cherchent un homme, un seul.</p>
+      <p class="fort">Leur capitaine sait lequel.</p>
+      <p>Il leur a dit non, il y a cinq ans. Il en porte encore la cicatrice. S’il descend, il emmène tout son équipage avec lui. S’il fait demi-tour, ils meurent dans le noir.</p>
+      <p>Le <em>Karn</em> descend. Ce qu’ils vont trouver sera plus lourd à porter que la faim.</p>
+      <p class="fiche">498 pages. L’ebook est disponible en lecture illimitée avec Kindle Unlimited.</p>
+      <div class="liens">
+        <a href="https://www.amazon.fr/dp/B0H3J21YKP">eBook Kindle : 4,99 €</a>
+        <a href="https://www.amazon.fr/dp/B0H3J48DSQ">Broché : 14,99 €</a>
+        <a href="https://www.babelio.com/livres/inconnu-Le-Fardeau-des-Vestiges/2075628">Babelio</a>
+      </div>
+    </div>
+  </article>
 
-    <div class="divider">⁂</div>
+  <article class="livre" id="tome-2">
+    <div class="cover">
+      <img src="tome-2.jpg" width="800" height="1200" loading="lazy" alt="Couverture de L’Éveil des Ombres : une rangée de silhouettes de pierre dans une caverne, traversées par une seule ligne de lumière bleue">
+    </div>
+    <div class="texte">
+      <p class="tome">Tome 2, vient de paraître</p>
+      <h2>L’Éveil des Ombres</h2>
+      <p class="quote">« Personne ne meurt de faim seul. »</p>
+      <p>Le <em>Karn</em> s’est écrasé au fond d’un canyon de Xylos, une lune interdite depuis plus d’un siècle. Plus de moteur, plus de boucliers. On coupe les barres de ration en deux, et Torian Ryzek compte son équipage matin et soir.</p>
+      <p>À l’infirmerie, un enfant dort dans un cocon de lumière, et la lumière baisse. Ce qui peut le garder en vie bat à trois kilomètres sous la roche, dans des grottes où d’autres sont descendus avant eux.</p>
+      <p class="fort">Personne n’en est remonté.</p>
+      <p>Et au-dessus d’eux, quelqu’un a commencé à chercher. Kalya Nex veut deux choses : l’enfant, et l’homme qui lui a dit non.</p>
+      <p class="fiche">426 pages. À lire après <em>Le Fardeau des Vestiges</em>.</p>
+      <div class="liens">
+        <!-- LIENS DU TOME 2 : en attendant ses deux pages Amazon, ils ouvrent la page auteur -->
+        <a href="https://www.amazon.fr/stores/author/B0H8SZPXXZ">eBook Kindle : 4,99 €</a>
+        <a href="https://www.amazon.fr/stores/author/B0H8SZPXXZ">Broché : 14,99 €</a>
+      </div>
+    </div>
+  </article>
 
-    <h2>L'auteur</h2>
-    <img src="portrait.jpg" alt="Portrait de Davy Thery, gravure" style="float:right;width:180px;margin:0 0 1rem 1.5rem;box-shadow:0 4px 20px rgba(74,155,142,.2)">
-    <p>Davy Thery est né en 1986. Lecteur de science-fiction depuis l'adolescence, d'Asimov à Herbert et Simmons, puis de McCarthy, Mantel et Damasio, il écrit depuis plusieurs années une saga de space opera français en six tomes, <em>L'Héritage des Vestiges</em>.</p>
+  <section class="auteur" id="auteur">
+    <img src="portrait.jpg" width="800" height="800" loading="lazy" alt="Portrait de Davy Thery, gravure">
+    <h2>L’auteur</h2>
+    <p>Davy Thery est né en 1986. Lecteur de science-fiction depuis l’adolescence, d’Asimov à Herbert et Simmons, puis de McCarthy, Mantel et Damasio, il écrit depuis plusieurs années une saga de space opera français en six tomes, <em>L’Héritage des Vestiges</em>.</p>
     <p><em>Le Fardeau des Vestiges</em> est son premier roman.</p>
+    <p>Pour être averti de la sortie du tome 3, suivez-le sur <a href="https://www.amazon.fr/stores/author/B0H8SZPXXZ">sa page auteur Amazon</a>, avec le bouton « Suivre ».</p>
+  </section>
 
-    <div class="divider">⁂</div>
-
-    <h2>À paraître</h2>
-    <p class="aparaitre">Livre II — <em>L'Éveil des Ombres</em>. Sur Xylos, lune interdite, le Karn n'est plus qu'une épave posée au fond d'un canyon. Dans sa cale, un enfant s'éteint lentement dans un cocon de lumière, et la seule chose capable de le sauver dort à trois kilomètres sous la roche. L'équipage a trois semaines. Il ignore encore qu'une sonde a déjà trouvé son ciel.</p>
-    <p style="margin-top:1rem;font-size:.9rem">Pour être averti de la sortie : suivez Davy Thery sur <a href="https://www.amazon.fr/stores/author/B0H8SZPXXZ" style="color:var(--teal)">sa page auteur Amazon</a> (bouton « Suivre »).</p>
-  </div>
 </main>
 
 <footer>
-  <p>Contact officiel / service de presse : <a href="mailto:davy.thery86@gmail.com">davy.thery86@gmail.com</a></p>
-  <p style="margin-top:.6rem">© 2026 Davy Thery — Tous droits réservés.</p>
+  <p>Contact officiel et service de presse : <a href="mailto:davy.thery86@gmail.com">davy.thery86@gmail.com</a></p>
+  <p>© 2026 Davy Thery. Tous droits réservés.</p>
 </footer>
 
 </div>
